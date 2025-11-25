@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>$850 Room for Rent - Quiet Cul-de-Sac in Ocoee</title>
+  <style>
+    body {font-family: system-ui, sans-serif; max-width: 640px; margin: 40px auto; padding: 20px; background:#fafafa; line-height:1.5;}
+    h1 {font-size:2em; margin-bottom:0;}
+    .price {color:#d32f2f; font-weight:bold; font-size:1.6em;}
+    .details {background:#fff; padding:20px; border-radius:8px; box-shadow:0 2px 10px rgba(0,0,0,0.1); margin:20px 0;}
+    label {display:block; margin:14px 0 6px; font-weight:600;}
+    input, textarea, select {width:100%; padding:12px; border:1px solid #ddd; border-radius:6px; box-sizing:border-box; font-size:1em;}
+    textarea {resize:vertical;}
+    button {background:#1976d2; color:white; padding:14px 24px; border:none; border-radius:6px; font-size:1.1em; cursor:pointer; margin-top:20px;}
+    button:hover {background:#1565c0;}
+    .footer {font-size:0.9em; color:#666; margin-top:50px;}
+  </style>
+</head>
+<body>
+
+  <h1>Room for Rent – $850/mo</h1>
+  <p class="price">Available January 1st, 2026</p>
+  
+  <div class="details">
+    <p><strong>Quiet cul-de-sac in Ocoee</strong> – 3 min to 429, 15 min to downtown Orlando.<br>
+    Rent includes utilities, high-speed internet, washer/dryer in-unit, and your own driveway parking spot.</p>
+    <p>Private bedroom + shared bathroom/kitchen/living. Looking for someone chill, employed, clean, and drama-free.</p>
+  </div>
+
+  <p>Fill this out only if you’re serious. Incomplete apps get ignored.</p>
+
+  <form id="roomForm">
+    <label>Full Name</label>
+    <input type="text" name="name" required>
+
+    <label>Phone (I’ll text or call)</label>
+    <input type="tel" name="phone" required>
+
+    <label>Email</label>
+    <input type="email" name="email" required>
+
+    <label>Current monthly take-home income (or how you’ll pay rent)</label>
+    <input type="text" name="income" placeholder="e.g. $3,800/mo" required>
+
+    <label>Earliest move-in date</label>
+    <input type="date" name="movein" min="2026-01-01" required>
+
+    <label>Why are you moving?</label>
+    <textarea name="reason" rows="3" required></textarea>
+
+    <label>Current or last landlord name + phone (I will actually call)</label>
+    <input type="text" name="landlord" placeholder="John Doe - 407-555-1234" required>
+
+    <label>Anything else I should know?<br><small>(pets, WFH schedule, overnight guests frequency, smoking/420, sleep schedule, etc.)</small></label>
+    <textarea name="other" rows="4" placeholder="Be honest — this is where most people get filtered"></textarea>
+
+    <button type="submit">Send Application</button>
+  </form>
+
+  <div class="footer">
+    Submissions go straight to my email. I usually reply within a few hours if it looks like a fit.
+  </div>
+
+  <!-- You’ll paste your own script here after deploying -->
+  <script>
+    // Placeholder – replace with your real backend in a minute
+    document.getElementById('roomForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert('Form ready! Hook up your real backend below.');
+    });
+  </script>
+</body>
+</html>
